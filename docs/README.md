@@ -7,7 +7,7 @@ Esta carpeta se prepara para organizar la documentación oficial de la reconstru
 - `00-blueprints/`: blueprints y definiciones estratégicas.
 - `01-documentos-rectores/`: documentos rectores y línea base.
 - `02-estandares/`: estándares de nomenclatura, versionado y trazabilidad.
-- `03-requisitos/`: requisitos funcionales, no funcionales, de seguridad y Requerimientos de Mantención (`REQ-MAN-XXX`) como sección documental independiente.
+- `03-requisitos/`: requisitos funcionales, no funcionales, de seguridad y Requerimientos de Mantención (`REQ-MANT-XXX`) como sección documental independiente.
 - `04-arquitectura/`: arquitectura, diagramas y decisiones técnicas.
 - `05-pruebas/`: planes, casos y resultados de pruebas.
 - `06-evidencias/`: evidencias controladas y hashes.
