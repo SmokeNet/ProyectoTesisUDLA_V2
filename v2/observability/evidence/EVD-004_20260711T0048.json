@@ -1,0 +1,12 @@
+{
+  "codigo": "EVD-004",
+  "requisito": "REQ-F-016",
+  "test": "TEST-004",
+  "fecha_hora": "2026-07-11T00:48:10-04:00",
+  "escenario": "Consulta API de eventos y estado a través del dashboard",
+  "componente": "dashboard / API / MySQL",
+  "resultado_obtenido": "El proxy interno del dashboard respondió 200 a /api/v1/status con status=ok, componentes api=ok y database=ok. La API expone además /api/v1/audit-events de solo lectura.",
+  "estado": "aprobado_en_laboratorio",
+  "procedencia": "Docker Compose V2: curl a http://127.0.0.1:18081/api/v1/status.",
+  "commit": "pendiente"
+}

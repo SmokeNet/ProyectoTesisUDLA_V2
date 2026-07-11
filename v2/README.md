@@ -28,6 +28,7 @@ Ejecutado y validado localmente:
 - Monitor sintético HTTP, reglas de clasificación, deduplicación de incidentes y cierre verificado.
 - Remediación de lista blanca: `restore_controlled_site`; no existe acceso a Docker, SSH ni al sistema anfitrión desde la API.
 - Revalidación automática y escalamiento auditable cuando una acción no está permitida o no puede verificarse.
+- Dashboard de solo lectura con proxy interno para estado, incidentes, observaciones y bitácora; sin controles de remediación.
 - Trece pruebas automatizadas aprobadas y manifiesto SHA-256 verificado.
 
 Pendiente: dashboard, Security Watcher, métricas ampliadas y la cobertura restante del backlog. La V2 no se presenta como WAF, SIEM, SOC ni solución invulnerable.

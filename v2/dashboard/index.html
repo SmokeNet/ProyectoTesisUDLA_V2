@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>V2 | Observabilidad</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background:#0c1422; color:#edf3ff; }
+    body { max-width:1200px; margin:0 auto; padding:24px; } h1 { margin:0; } .muted{color:#aab9d0}
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:20px 0; }
+    section { background:#142136; border:1px solid #2a3d5c; border-radius:10px; padding:16px; overflow:auto; }
+    .ok { color:#79e39b } .bad { color:#ff9090 } .warn { color:#ffd171 } table{width:100%;border-collapse:collapse;font-size:.9rem} th,td{padding:8px;border-bottom:1px solid #2a3d5c;text-align:left;vertical-align:top} button{float:right;padding:8px 12px;border:0;border-radius:6px;background:#3e78d5;color:white;cursor:pointer}
+  </style>
+</head>
+<body>
+  <h1>Observabilidad V2 <button id="refresh">Actualizar</button></h1>
+  <p class="muted">Panel de solo lectura para laboratorio. Datos medidos por la API; no reemplaza un SOC, SIEM ni WAF.</p>
+  <div id="summary" class="grid"></div>
+  <section><h2>Incidentes</h2><div id="incidents"></div></section>
+  <section><h2>Historial de observaciones</h2><div id="observations"></div></section>
+  <section><h2>Bitácora y procedencia</h2><div id="events"></div></section>
+  <script>
+    const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const rows = (items, fields) => items.length ? `<table><thead><tr>${fields.map(f=>`<th>${esc(f)}</th>`).join('')}</tr></thead><tbody>${items.map(i=>`<tr>${fields.map(f=>`<td>${esc(i[f])}</td>`).join('')}</tr>`).join('')}</tbody></table>` : '<p class="muted">Sin datos.</p>';
+    async function get(path) { const response = await fetch(path); if (!response.ok) throw new Error(`${path}: ${response.status}`); return response.json(); }
+    async function render() {
+      try {
+        const [status, services, incidents, observations, events] = await Promise.all([get('/api/v1/status'), get('/api/v1/services'), get('/api/v1/incidents'), get('/api/v1/observations?limit=20'), get('/api/v1/audit-events?limit=20')]);
+        const open = incidents.filter(i => i.status === 'open').length, escalated = incidents.filter(i => i.status === 'escalated').length;
+        document.querySelector('#summary').innerHTML = `<section><b>Plataforma</b><p class="${status.status==='ok'?'ok':'bad'}">${esc(status.status)}</p></section><section><b>Servicios</b><p>${services.length}</p></section><section><b>Incidentes abiertos</b><p class="${open?'warn':'ok'}">${open}</p></section><section><b>Escalados</b><p class="${escalated?'bad':'ok'}">${escalated}</p></section>`;
+        document.querySelector('#incidents').innerHTML = rows(incidents, ['id','service_id','classification','severity','status','occurrences','opened_at','closed_at']);
+        document.querySelector('#observations').innerHTML = rows(observations, ['id','service_id','status','http_status','response_ms','rule_result','observed_at']);
+        document.querySelector('#events').innerHTML = rows(events, ['id','event_type','component','result','detail','occurred_at']);
+      } catch (error) { document.querySelector('#summary').innerHTML = `<section><p class="bad">No fue posible obtener el estado: ${esc(error.message)}</p></section>`; }
+    }
+    document.querySelector('#refresh').addEventListener('click', render); render();
+  </script>
+</body>
+</html>

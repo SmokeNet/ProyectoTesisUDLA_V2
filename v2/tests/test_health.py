@@ -13,3 +13,10 @@ def test_liveness_and_database_readiness():
     assert ready.status_code == 200
     assert ready.json()["database"] == "sqlite"
     assert status.json()["source"] == "measured"
+
+
+def test_audit_events_are_read_only_and_serializable():
+    with TestClient(app) as client:
+        response = client.get("/api/v1/audit-events?limit=10")
+    assert response.status_code == 200
+    assert isinstance(response.json(), list)

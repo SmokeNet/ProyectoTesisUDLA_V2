@@ -25,6 +25,7 @@ Invoke-RestMethod http://127.0.0.1:8000/health/live
 Invoke-RestMethod http://127.0.0.1:8000/health/ready
 Invoke-RestMethod http://127.0.0.1:8000/api/v1/status
 Invoke-WebRequest http://127.0.0.1:8080/health.html
+Invoke-WebRequest http://127.0.0.1:8081/
 ```
 
 ## Escenario seguro de demostración: degradación y restauración

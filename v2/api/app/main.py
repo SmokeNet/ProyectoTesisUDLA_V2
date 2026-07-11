@@ -279,6 +279,26 @@ def list_observations(
     ]
 
 
+@app.get("/api/v1/audit-events", tags=["events"])
+def list_audit_events(
+    limit: int = Query(default=50, ge=1, le=100),
+    db: Session = Depends(get_db),
+) -> list[dict[str, object]]:
+    """Expone bitácora de solo lectura sin secretos ni cuerpos de solicitudes."""
+    items = db.scalars(select(AuditEvent).order_by(AuditEvent.id.desc()).limit(limit))
+    return [
+        {
+            "id": item.id,
+            "event_type": item.event_type,
+            "component": item.component,
+            "result": item.result,
+            "detail": item.detail,
+            "occurred_at": item.occurred_at,
+        }
+        for item in items
+    ]
+
+
 @app.get("/api/v1/incidents", tags=["incidents"])
 def list_incidents(
     incident_status: str | None = Query(default=None, alias="status", pattern="^(open|resolved|escalated)$"),
