@@ -1,0 +1,12 @@
+{
+  "codigo": "EVD-039",
+  "requisito": "REQ-F-007",
+  "test": "TEST-039",
+  "fecha_hora": "2026-07-11T04:33:00-04:00",
+  "escenario": "Ciclo de vida y deduplicación de incidente",
+  "componente": "API / incidents",
+  "resultado_obtenido": "Tres observaciones content_mismatch compartieron incidente id 1; occurrences=3; cierre rechazado sin observación saludable y aceptado después de revalidación healthy",
+  "estado": "aprobado_en_laboratorio",
+  "procedencia": "Docker Compose V2 y consulta SQL reproducible",
+  "commit": "pendiente"
+}

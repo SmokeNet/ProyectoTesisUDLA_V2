@@ -15,7 +15,8 @@ from sqlalchemy.orm import Session
 from .config import ConfigurationError, Settings
 from .database import build_engine, check_database, initialize_schema, session_factory
 from .logging_config import configure_logging
-from .models import AuditEvent, Observation, Service
+from .models import AuditEvent, Incident, Observation, Service, utc_now
+from observability.incidents import OPEN, RESOLVED, severity_for
 from observability.monitor import observe
 from observability.rules import classify
 
@@ -58,6 +59,19 @@ class ServiceProfileIn(BaseModel):
     target_url: HttpUrl
     expected_text: str | None = Field(default=None, max_length=500)
     timeout_ms: int = Field(default=5000, ge=250, le=30_000)
+
+
+class IncidentResolutionIn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    observation_id: int = Field(ge=1)
+
+
+class ServiceProfileUpdateIn(BaseModel):
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+
+    expected_text: str | None = Field(default=None, max_length=500)
+    timeout_ms: int | None = Field(default=None, ge=250, le=30_000)
 
 
 def get_db():
@@ -142,6 +156,20 @@ def list_services(db: Session = Depends(get_db)) -> list[dict[str, object]]:
     ]
 
 
+@app.put("/api/v1/services/{service_code}", dependencies=[Depends(require_write_key)], tags=["services"])
+def update_service(service_code: str, payload: ServiceProfileUpdateIn, db: Session = Depends(get_db)) -> dict[str, object]:
+    service = db.scalar(select(Service).where(Service.code == service_code))
+    if service is None:
+        raise HTTPException(status_code=404, detail="service_not_found")
+    if payload.expected_text is not None:
+        service.expected_text = payload.expected_text
+    if payload.timeout_ms is not None:
+        service.timeout_ms = payload.timeout_ms
+    db.add(AuditEvent(event_type="service_profile_updated", component="api", result="ok", detail=service.code))
+    db.commit()
+    return {"code": service.code, "expected_text": service.expected_text, "timeout_ms": service.timeout_ms}
+
+
 @app.post("/api/v1/services/{service_code}/observations/run", status_code=201, dependencies=[Depends(require_write_key)], tags=["observations"])
 def run_observation(service_code: str, db: Session = Depends(get_db)) -> dict[str, object]:
     service = db.scalar(select(Service).where(Service.code == service_code))
@@ -160,6 +188,31 @@ def run_observation(service_code: str, db: Session = Depends(get_db)) -> dict[st
     )
     service.status = result.status
     db.add(observation)
+    db.flush()
+    incident_id: int | None = None
+    if result.status != "healthy":
+        incident = db.scalar(
+            select(Incident).where(
+                Incident.service_id == service.id,
+                Incident.classification == rule_result,
+                Incident.status == OPEN,
+            )
+        )
+        if incident is None:
+            incident = Incident(
+                service_id=service.id,
+                opened_observation_id=observation.id,
+                last_observation_id=observation.id,
+                classification=rule_result,
+                severity=severity_for(result),
+                status=OPEN,
+            )
+            db.add(incident)
+            db.flush()
+        else:
+            incident.last_observation_id = observation.id
+            incident.occurrences += 1
+        incident_id = incident.id
     db.add(AuditEvent(event_type="synthetic_observation", component="observability", result=rule_result, detail=service.code))
     db.commit()
     db.refresh(observation)
@@ -172,6 +225,7 @@ def run_observation(service_code: str, db: Session = Depends(get_db)) -> dict[st
         "content_ok": observation.content_ok,
         "rule_result": observation.rule_result,
         "observed_at": observation.observed_at,
+        "incident_id": incident_id,
     }
 
 
@@ -195,3 +249,45 @@ def list_observations(
         }
         for item in items
     ]
+
+
+@app.get("/api/v1/incidents", tags=["incidents"])
+def list_incidents(
+    incident_status: str | None = Query(default=None, alias="status", pattern="^(open|resolved|escalated)$"),
+    db: Session = Depends(get_db),
+) -> list[dict[str, object]]:
+    query = select(Incident).order_by(Incident.id.desc())
+    if incident_status:
+        query = query.where(Incident.status == incident_status)
+    return [
+        {
+            "id": item.id,
+            "service_id": item.service_id,
+            "classification": item.classification,
+            "severity": item.severity,
+            "status": item.status,
+            "occurrences": item.occurrences,
+            "opened_at": item.opened_at,
+            "closed_at": item.closed_at,
+            "last_observation_id": item.last_observation_id,
+        }
+        for item in db.scalars(query)
+    ]
+
+
+@app.post("/api/v1/incidents/{incident_id}/resolve", dependencies=[Depends(require_write_key)], tags=["incidents"])
+def resolve_incident(incident_id: int, payload: IncidentResolutionIn, db: Session = Depends(get_db)) -> dict[str, object]:
+    incident = db.get(Incident, incident_id)
+    if incident is None:
+        raise HTTPException(status_code=404, detail="incident_not_found")
+    if incident.status != OPEN:
+        raise HTTPException(status_code=409, detail="incident_not_open")
+    observation = db.get(Observation, payload.observation_id)
+    if observation is None or observation.service_id != incident.service_id or observation.status != "healthy":
+        raise HTTPException(status_code=409, detail="verified_healthy_observation_required")
+    incident.status = RESOLVED
+    incident.last_observation_id = observation.id
+    incident.closed_at = utc_now()
+    db.add(AuditEvent(event_type="incident_resolved", component="api", result="verified", detail=str(incident.id)))
+    db.commit()
+    return {"id": incident.id, "status": incident.status, "closed_at": incident.closed_at}

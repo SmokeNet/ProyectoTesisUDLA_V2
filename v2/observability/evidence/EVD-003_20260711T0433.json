@@ -1,0 +1,12 @@
+{
+  "codigo": "EVD-003",
+  "requisito": "REQ-F-008",
+  "test": "TEST-003",
+  "fecha_hora": "2026-07-11T04:33:00-04:00",
+  "escenario": "Registro persistente de observaciones e incidentes",
+  "componente": "API / MySQL",
+  "resultado_obtenido": "MySQL contiene 7 observaciones para 3 servicios y un incidente con estado resolved; datos consultados tras recrear la API",
+  "estado": "aprobado_en_laboratorio",
+  "procedencia": "Consulta SQL reproducible en contenedor mysql",
+  "commit": "pendiente"
+}
