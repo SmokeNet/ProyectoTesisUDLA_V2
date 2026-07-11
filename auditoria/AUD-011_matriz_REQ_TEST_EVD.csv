@@ -1,0 +1,62 @@
+﻿requisito,test,evd,estado_plan,ejecucion_real_repo
+REQ-F-001,TEST-035,EVD-035,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-002,TEST-036,EVD-036,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-003,TEST-037,EVD-037,Candidato condicionado; no implementado ni aprobado en V2.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-004,TEST-001 esperado en DOC-04.,"EVD-001 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-005,TEST-038,EVD-038,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-006,TEST-002 esperado en DOC-04.,"EVD-002 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-007,TEST-039,EVD-039,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-008,TEST-003 esperado en DOC-04.,"EVD-003 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-009,TEST-040,EVD-040,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-010,TEST-041,EVD-041,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-011,TEST-007 esperado en DOC-04.,"EVD-007 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-012,TEST-048,EVD-048,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-013,TEST-008 esperado en DOC-04.,"EVD-008 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-014,TEST-049,EVD-049,El mecanismo inicial puede limitarse a registro y visualización internos.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-015,TEST-006 esperado en DOC-04.,"EVD-006 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-016,TEST-004 esperado en DOC-04.,"EVD-004 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-017,TEST-042,EVD-042,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-018,TEST-043,EVD-043,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-019,TEST-044,EVD-044,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-020,TEST-045,EVD-045,Candidato condicionado; no habilita métricas oficiales sin campaña de medición.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-021,TEST-005 esperado en DOC-04.,"EVD-005 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-022,TEST-046,EVD-046,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-023,TEST-047,EVD-047,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-F-024,TEST-011 esperado en DOC-04.,"EVD-011 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-001,TEST-027 esperado en DOC-04.,"EVD-027 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-002,TEST-028 esperado en DOC-04.,"EVD-028 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-003,TEST-029 esperado en DOC-04.,"EVD-029 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-004,TEST-030 esperado en DOC-04.,"EVD-030 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-005,TEST-031 esperado en DOC-04.,"EVD-031 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-006,TEST-032 esperado en DOC-04.,"EVD-032 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-007,TEST-033 esperado en DOC-04.,"EVD-033 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-008,TEST-034 esperado en DOC-04.,"EVD-034 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-009,TEST-009,EVD-009,Propuesto — reemplaza trazablemente REQ-MANT-009 para la propuesta v1.1.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-010,TEST-010,EVD-010,Propuesto — reemplaza trazablemente REQ-MANT-010 para la propuesta v1.1.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-011,TEST-057,EVD-057,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-012,TEST-058,EVD-058,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-013,TEST-059,EVD-059,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-014,TEST-060,EVD-060,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-MANT-015,TEST-061,EVD-061,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-001,TEST-012 esperado en DOC-04.,"EVD-012 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-002,TEST-013 esperado en DOC-04.,"EVD-013 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-003,TEST-014 esperado en DOC-04.,"EVD-014 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-004,TEST-015 esperado en DOC-04.,"EVD-015 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-005,TEST-016 esperado en DOC-04.,"EVD-016 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-006,TEST-017 esperado en DOC-04.,"EVD-017 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-007,TEST-018 esperado en DOC-04.,"EVD-018 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-008,TEST-019 esperado en DOC-04.,"EVD-019 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-009,TEST-050,EVD-050,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-010,TEST-051,EVD-051,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-011,TEST-052,EVD-052,Candidato condicionado; no define umbrales arbitrarios.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-NF-012,TEST-053,EVD-053,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-SEC-001,TEST-020 esperado en DOC-04.,"EVD-020 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-SEC-002,TEST-021 esperado en DOC-04.,"EVD-021 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-SEC-003,TEST-022 esperado en DOC-04.,"EVD-022 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-SEC-004,TEST-023 esperado en DOC-04.,"EVD-023 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-SEC-005,TEST-024 esperado en DOC-04.,"EVD-024 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-SEC-006,TEST-025 esperado en DOC-04.,"EVD-025 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-SEC-007,TEST-026 esperado en DOC-04.,"EVD-026 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",Propuesto v1.1; pendiente de aprobación.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-SEC-008,TEST-054,EVD-054,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-SEC-009,TEST-055,EVD-055,Propuesto — ampliación controlada v1.1; pendiente de aprobación de baseline.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos
+REQ-SEC-010,TEST-056,EVD-056,Candidato condicionado; no declara WAF ni protección empresarial.,No ejecutado: DOC-04/docs/06-evidencias aún no contienen artefactos

@@ -1,0 +1,62 @@
+﻿requisito,objetivo,componente,doc03,test,evd,doc09,defensa,estado
+REQ-F-001,,v2/observability/config,DOC-03 sección Diseño del monitor; revisión requerida por v1.1.,TEST-035,EVD-035,,,Nominal; ejecución pendiente
+REQ-F-002,,v2/observability,DOC-03 sección Diseño del monitor; revisión requerida por v1.1.,TEST-036,EVD-036,,,Nominal; ejecución pendiente
+REQ-F-003,,v2/observability,DOC-03 sección Diseño del monitor; decisión pendiente.,TEST-037,EVD-037,,,Nominal; ejecución pendiente
+REQ-F-004,,v2/playwright-monitor o v2/observability (pendiente de implementación V2).,DOC-03 sección Observabilidad sintética / Diseño del monitor.,TEST-001 esperado en DOC-04.,"EVD-001 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-F-005,,v2/observability,DOC-03 sección Diseño del monitor y modelo de datos.,TEST-038,EVD-038,,,Nominal; ejecución pendiente
+REQ-F-006,,"v2/observability/rules, v2/playwright-monitor.",DOC-03 sección Motor de detección operacional.,TEST-002 esperado en DOC-04.,"EVD-002 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-F-007,,"v2/observability/rules, v2/api",DOC-03 sección Motor de detección y modelo de datos.,TEST-039,EVD-039,,,Nominal; ejecución pendiente
+REQ-F-008,,"v2/api, v2/docker, base MySQL pendiente.",DOC-03 sección Modelo de datos y persistencia.,TEST-003 esperado en DOC-04.,"EVD-003 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-F-009,,"v2/api, v2/docker",DOC-03 sección Modelo de datos y persistencia.,TEST-040,EVD-040,,,Nominal; ejecución pendiente
+REQ-F-010,,"v2/api, v2/docker",DOC-03 sección Modelo de datos y política de respuesta.,TEST-041,EVD-041,,,Nominal; ejecución pendiente
+REQ-F-011,,"v2/remediacion, v2/observability.",DOC-03 sección Motor de remediación segura.,TEST-007 esperado en DOC-04.,"EVD-007 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-F-012,,"v2/remediacion, v2/observability",DOC-03 sección Política de respuesta y revalidación.,TEST-048,EVD-048,,,Nominal; ejecución pendiente
+REQ-F-013,,"v2/remediacion, v2/api.",DOC-03 sección Política de escalamiento.,TEST-008 esperado en DOC-04.,"EVD-008 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-F-014,,"v2/api, v2/dashboard",DOC-03 sección Escalamiento; ampliación pendiente.,TEST-049,EVD-049,,,Nominal; ejecución pendiente
+REQ-F-015,,"docs/06-evidencias, v2/observability/evidence.",DOC-03 sección Gestión de evidencias.,TEST-006 esperado en DOC-04.,"EVD-006 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-F-016,,v2/api.,DOC-03 sección Contratos API / OpenAPI.,TEST-004 esperado en DOC-04.,"EVD-004 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-F-017,,v2/api,DOC-03 sección Contratos de API.,TEST-042,EVD-042,,,Nominal; ejecución pendiente
+REQ-F-018,,v2/api,DOC-03 sección Contratos de API y modelo de datos.,TEST-043,EVD-043,,,Nominal; ejecución pendiente
+REQ-F-019,,v2/api,DOC-03 sección Contratos de API y gestión de evidencias.,TEST-044,EVD-044,,,Nominal; ejecución pendiente
+REQ-F-020,,v2/api,DOC-03 sección Contratos de API; ampliación pendiente.,TEST-045,EVD-045,,,Nominal; ejecución pendiente
+REQ-F-021,,v2/dashboard.,DOC-03 sección Interfaz de monitoreo y presentación.,TEST-005 esperado en DOC-04.,"EVD-005 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-F-022,,v2/dashboard,DOC-03 sección Diseño de dashboard.,TEST-046,EVD-046,,,Nominal; ejecución pendiente
+REQ-F-023,,v2/dashboard,DOC-03 sección Diseño de dashboard y evidencias.,TEST-047,EVD-047,,,Nominal; ejecución pendiente
+REQ-F-024,,"v2/sitio-respaldo, v2/docker.",DOC-03 sección Continuidad operacional limitada.,TEST-011 esperado en DOC-04.,"EVD-011 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-MANT-001,,"docs/07-manuales, v2/README.",DOC-03 deberá identificar manuales/procedimientos derivados.,TEST-027 esperado en DOC-04.,"EVD-027 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-MANT-002,,"SGDP, GitHub.",DOC-03 deberá mantener convenciones de versiones/componentes.,TEST-028 esperado en DOC-04.,"EVD-028 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-MANT-003,,"v2/api, v2/observability/logging.",DOC-03 sección Logging y bitácora.,TEST-029 esperado en DOC-04.,"EVD-029 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-MANT-004,,"v2/, legacy/, auditoria/.",DOC-03 sección Estrategia de evolución modular.,TEST-030 esperado en DOC-04.,"EVD-030 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-MANT-005,,"legacy/proyecto-v1, docs/06-evidencias.",DOC-03 sección Gestión de datos/evidencias históricas.,TEST-031 esperado en DOC-04.,"EVD-031 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-MANT-006,,"docs/07-manuales, v2/docker, v2/scripts.",DOC-03 deberá identificar operaciones soportadas.,TEST-032 esperado en DOC-04.,"EVD-032 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-MANT-007,,"v2/observability, v2/remediacion.",DOC-03 sección Revalidación y soporte.,TEST-033 esperado en DOC-04.,"EVD-033 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-MANT-008,,"v2/sitio-respaldo, docs/07-manuales.",DOC-03 sección Continuidad acotada.,TEST-034 esperado en DOC-04.,"EVD-034 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-MANT-009,,"v2/, legacy/proyecto-v1/, auditoria/AUD-003.",DOC-03 sección Estrategia de promoción legacy.,TEST-009,EVD-009,,,Nominal; ejecución pendiente
+REQ-MANT-010,,"v2/scripts, docs/07-manuales, docs/08-informe-defensa.",DOC-03 sección Preparación para pruebas y demo.,TEST-010,EVD-010,,,Nominal; ejecución pendiente
+REQ-MANT-011,,"v2/docker, v2/api",DOC-03 sección Persistencia y operación.,TEST-057,EVD-057,,,Nominal; ejecución pendiente
+REQ-MANT-012,,"docs/06-evidencias, v2/observability",DOC-03 sección Evidencias y operación.,TEST-058,EVD-058,,,Nominal; ejecución pendiente
+REQ-MANT-013,,"v2/, auditoria/AUD-003",DOC-03 sección Estrategia de promoción y modularidad.,TEST-059,EVD-059,,,Nominal; ejecución pendiente
+REQ-MANT-014,,"SGDP, repositorio Git",DOC-03 sección Operación; ampliación pendiente.,TEST-060,EVD-060,,,Nominal; ejecución pendiente
+REQ-MANT-015,,"docs/07-manuales, SGDP",DOC-03 sección Operación y mantenibilidad.,TEST-061,EVD-061,,,Nominal; ejecución pendiente
+REQ-NF-001,,SGDP completo.,DOC-03 deberá mantener IDs de requerimientos en vistas/componentes.,TEST-012 esperado en DOC-04.,"EVD-012 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-NF-002,,"v2/docker, repositorio Git.",DOC-03 sección Despliegue y contenedores.,TEST-013 esperado en DOC-04.,"EVD-013 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-NF-003,,"v2/api, v2/dashboard, v2/observability, v2/remediacion, v2/tests.",DOC-03 vista lógica y vista de componentes.,TEST-014 esperado en DOC-04.,"EVD-014 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-NF-004,,"SGDP, repositorio, informe/defensa.",DOC-03 deberá referenciar solo capacidades con REQ vigente.,TEST-015 esperado en DOC-04.,"EVD-015 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-NF-005,,"docs/05-pruebas, docs/06-evidencias.",DOC-03 deberá definir puntos donde se genera evidencia.,TEST-016 esperado en DOC-04.,"EVD-016 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-NF-006,,"docs/08-informe-defensa, DOC-09.",DOC-03 deberá diferenciar controles prototipo vs. soluciones empresariales.,TEST-017 esperado en DOC-04.,"EVD-017 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-NF-007,,"DOC-02, DOC-04.",DOC-03 no debe abrirse hasta auditoría del DOC-02.,TEST-018 esperado en DOC-04.,"EVD-018 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-NF-008,,"v2/dashboard, docs/07-manuales, docs/08-informe-defensa.",DOC-03 sección UX de dashboard y demo.,TEST-019 esperado en DOC-04.,"EVD-019 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-NF-009,,"v2/observability/config, v2/docker",DOC-03 sección Despliegue y configuración.,TEST-050,EVD-050,,,Nominal; ejecución pendiente
+REQ-NF-010,,"v2/api, v2/docker",DOC-03 sección Modelo lógico de datos.,TEST-051,EVD-051,,,Nominal; ejecución pendiente
+REQ-NF-011,,"v2/api, v2/dashboard",DOC-03 sección Métricas y límites; ampliación pendiente.,TEST-052,EVD-052,,,Nominal; ejecución pendiente
+REQ-NF-012,,"v2/observability, v2/api",DOC-03 sección Operación y logging; ampliación pendiente.,TEST-053,EVD-053,,,Nominal; ejecución pendiente
+REQ-SEC-001,,"v2/tests, docs/07-manuales.",DOC-03 sección Modelo de amenazas controlado.,TEST-020 esperado en DOC-04.,"EVD-020 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-SEC-002,,v2/remediacion.,DOC-03 sección Política de acciones permitidas.,TEST-021 esperado en DOC-04.,"EVD-021 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-SEC-003,,v2/observability/security o componente defensivo pendiente.,DOC-03 sección Motor defensivo / Security Watcher candidato.,TEST-022 esperado en DOC-04.,"EVD-022 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-SEC-004,,"v2/remediacion, v2/api.",DOC-03 sección Escalamiento y manejo de estados.,TEST-023 esperado en DOC-04.,"EVD-023 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-SEC-005,,"docs/06-evidencias, v2/observability/evidence.",DOC-03 sección Seguridad de evidencias.,TEST-024 esperado en DOC-04.,"EVD-024 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-SEC-006,,"SGDP, auditoria/AUD-003, v2/.",DOC-03 solo puede diseñar estas capacidades si DOC-02 las mantiene como candidatas condicionadas.,TEST-025 esperado en DOC-04.,"EVD-025 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-SEC-007,,"docs/08-informe-defensa, DOC-09.",DOC-03 deberá reflejar alcance prototipo en arquitectura de seguridad.,TEST-026 esperado en DOC-04.,"EVD-026 esperada con metadatos, resultado y hash SHA-256 cuando aplique.",,,Nominal; ejecución pendiente
+REQ-SEC-008,,"v2/docker, v2/api",DOC-03 sección Despliegue y controles operativos.,TEST-054,EVD-054,,,Nominal; ejecución pendiente
+REQ-SEC-009,,v2/api,DOC-03 sección Contratos de API y seguridad.,TEST-055,EVD-055,,,Nominal; ejecución pendiente
+REQ-SEC-010,,"v2/docker, v2/api",DOC-03 sección Despliegue y seguridad; decisión pendiente.,TEST-056,EVD-056,,,Nominal; ejecución pendiente

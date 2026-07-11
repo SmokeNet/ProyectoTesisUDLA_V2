@@ -1,0 +1,79 @@
+﻿req,depende_de,tipo,justificacion,correccion
+REQ-F-001,—,Relación informativa,No requiere otra ficha como precondición.,Sin dependencia artificial.
+REQ-F-002,REQ-F-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-003,REQ-F-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-004,REQ-F-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-005,REQ-F-004,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-006,REQ-F-005,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-007,REQ-F-006,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-008,REQ-F-006,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-009,REQ-F-008,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-010,REQ-F-008,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-011,REQ-F-007,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-012,REQ-F-011,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-013,REQ-F-011,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-014,REQ-F-013,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-015,REQ-F-008,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-015,REQ-F-012,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-016,REQ-F-008,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-017,REQ-F-016,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-018,REQ-F-016,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-018,REQ-F-009,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-019,REQ-F-016,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-019,REQ-F-010,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-019,REQ-F-015,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-020,REQ-F-016,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-020,REQ-NF-011,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-021,REQ-F-016,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-021,REQ-F-007,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-022,REQ-F-021,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-022,REQ-F-018,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-023,REQ-F-021,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-023,REQ-F-019,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-F-024,REQ-F-012,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-001,—,Relación informativa,No requiere otra ficha como precondición.,Sin dependencia artificial.
+REQ-MANT-002,REQ-MANT-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-003,REQ-F-008,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-004,REQ-NF-003,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-005,REQ-F-009,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-005,REQ-SEC-005,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-006,REQ-MANT-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-007,REQ-F-012,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-008,REQ-F-024,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-009,REQ-MANT-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-009,REQ-NF-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-010,REQ-F-015,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-010,REQ-MANT-006,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-011,REQ-MANT-005,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-012,REQ-MANT-003,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-012,REQ-MANT-005,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-013,REQ-MANT-004,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-013,REQ-MANT-009,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-014,REQ-MANT-002,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-014,REQ-MANT-006,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-015,REQ-MANT-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-MANT-015,REQ-MANT-006,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-NF-001,—,Relación informativa,No requiere otra ficha como precondición.,Sin dependencia artificial.
+REQ-NF-002,—,Relación informativa,No requiere otra ficha como precondición.,Sin dependencia artificial.
+REQ-NF-003,REQ-NF-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-NF-004,REQ-NF-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-NF-005,REQ-F-015,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-NF-006,—,Relación informativa,No requiere otra ficha como precondición.,Sin dependencia artificial.
+REQ-NF-007,REQ-NF-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-NF-008,REQ-F-021,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-NF-009,REQ-NF-002,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-NF-010,REQ-F-008,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-NF-011,—,Relación informativa,No requiere otra ficha como precondición.,Sin dependencia artificial.
+REQ-NF-012,REQ-F-008,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-NF-012,REQ-NF-010,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-SEC-001,—,Relación informativa,No requiere otra ficha como precondición.,Sin dependencia artificial.
+REQ-SEC-002,—,Relación informativa,No requiere otra ficha como precondición.,Sin dependencia artificial.
+REQ-SEC-003,REQ-SEC-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-SEC-004,REQ-SEC-003,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-SEC-005,REQ-F-015,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-SEC-005,REQ-SEC-002,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-SEC-006,REQ-SEC-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-SEC-007,REQ-SEC-006,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-SEC-008,REQ-SEC-001,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-SEC-009,REQ-SEC-008,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.
+REQ-SEC-010,REQ-SEC-009,Precondición técnica/documental,Debe existir antes para validar la capacidad.,Dependencia reconstruida; se eliminó relación invertida/circular.

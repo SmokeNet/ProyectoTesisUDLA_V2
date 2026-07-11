@@ -1,0 +1,89 @@
+﻿orden_xml,numero_tabla,nombre,encabezado,filas_datos,primera_fila
+1,1,Control documental de DOC-02 Especificación de Requerimientos,Campo | Valor,11,Código documental | DOC-02
+2,2,Historial de versiones,Versión | Fecha | Autor | Descripción del cambio | Estado,3,"0.1 | 09-07-2026 | Bryan Soto Fariña | Creación inicial del DOC-02 para Fase 2, con auditoría de entrada, modelo documental, requerimientos trazables y matrices de ingeniería. | Borrador controlado"
+3,3,Fuentes auditadas (FA) para DOC-02,ID | Fuente auditada | Versión / ubicación | Uso en DOC-02,10,"FA-001 | DOC-01 — Project Charter | v0.4 | Objetivos, alcance, exclusiones, entregables, riesgos y criterios de éxito."
+4,4,Hallazgos de auditoría documental de entrada,Hallazgo | Evidencia | Impacto en requerimientos | Decisión de ingeniería,6,V2 no es implementación funcional aprobada | BL-001 v0.2 y v2/README | Los requerimientos nacen como propuestos o candidatos condicionados. | No declarar capacidades ejecutadas hasta DOC-03/DOC-04/EVD.
+5,5,Convenciones de clasificación de requerimientos,Categoría | Código | Criterio de inclusión | Regla de exclusión,4,Requisito Funcional | REQ-F-XXX | Comportamiento observable del sistema o servicio del ecosistema. | No incluir atributos de calidad ni procedimientos de mantenimiento.
+6,6,Modelo documental de ficha de requisito,Campo | Propósito | Regla de uso,17,"Código único | Identificar requisito sin ambigüedad. | Debe seguir EST-001: REQ-F, REQ-NF, REQ-SEC o REQ-MANT."
+7,7,Glosario y convenciones operacionales,Término | Definición operacional en DOC-02 | Fuente,8,V2 | Raíz limpia de reconstrucción gradual; no implementación funcional aprobada por sí sola. | BL-001 / v2 README
+8,8,Ficha de requisito REQ-F-001,Campo | Valor,17,Código único | REQ-F-001
+9,9,Ficha de requisito REQ-F-002,Campo | Valor,17,Código único | REQ-F-002
+10,10,Ficha de requisito REQ-F-003,Campo | Valor,17,Código único | REQ-F-003
+11,11,Ficha de requerimiento REQ-F-004,Campo | Valor,17,Código único | REQ-F-004
+12,12,Ficha de requisito REQ-F-005,Campo | Valor,17,Código único | REQ-F-005
+13,13,Ficha de requerimiento REQ-F-006,Campo | Valor,17,Código único | REQ-F-006
+14,14,Ficha de requisito REQ-F-007,Campo | Valor,17,Código único | REQ-F-007
+15,15,Ficha de requerimiento REQ-F-008,Campo | Valor,17,Código único | REQ-F-008
+16,16,Ficha de requisito REQ-F-009,Campo | Valor,17,Código único | REQ-F-009
+17,17,Ficha de requisito REQ-F-010,Campo | Valor,17,Código único | REQ-F-010
+18,18,Ficha de requerimiento REQ-F-011,Campo | Valor,17,Código único | REQ-F-011
+19,19,Ficha de requisito REQ-F-012,Campo | Valor,17,Código único | REQ-F-012
+20,20,Ficha de requerimiento REQ-F-013,Campo | Valor,17,Código único | REQ-F-013
+21,21,Ficha de requisito REQ-F-014,Campo | Valor,17,Código único | REQ-F-014
+22,22,Ficha de requerimiento REQ-F-015,Campo | Valor,17,Código único | REQ-F-015
+23,23,Ficha de requerimiento REQ-F-016,Campo | Valor,17,Código único | REQ-F-016
+24,24,Ficha de requisito REQ-F-017,Campo | Valor,17,Código único | REQ-F-017
+25,25,Ficha de requisito REQ-F-018,Campo | Valor,17,Código único | REQ-F-018
+26,26,Ficha de requisito REQ-F-019,Campo | Valor,17,Código único | REQ-F-019
+27,27,Ficha de requisito REQ-F-020,Campo | Valor,17,Código único | REQ-F-020
+28,28,Ficha de requerimiento REQ-F-021,Campo | Valor,17,Código único | REQ-F-021
+29,29,Ficha de requisito REQ-F-022,Campo | Valor,17,Código único | REQ-F-022
+30,30,Ficha de requisito REQ-F-023,Campo | Valor,17,Código único | REQ-F-023
+31,31,Ficha de requerimiento REQ-F-024,Campo | Valor,17,Código único | REQ-F-024
+32,32,Ficha de requerimiento REQ-NF-001,Campo | Valor,17,Código único | REQ-NF-001
+33,33,Ficha de requerimiento REQ-NF-002,Campo | Valor,17,Código único | REQ-NF-002
+34,34,Ficha de requerimiento REQ-NF-003,Campo | Valor,17,Código único | REQ-NF-003
+35,35,Ficha de requerimiento REQ-NF-004,Campo | Valor,17,Código único | REQ-NF-004
+36,36,Ficha de requerimiento REQ-NF-005,Campo | Valor,17,Código único | REQ-NF-005
+37,37,Ficha de requerimiento REQ-NF-006,Campo | Valor,17,Código único | REQ-NF-006
+38,38,Ficha de requerimiento REQ-NF-007,Campo | Valor,17,Código único | REQ-NF-007
+39,39,Ficha de requerimiento REQ-NF-008,Campo | Valor,17,Código único | REQ-NF-008
+40,40,Ficha de requisito REQ-NF-009,Campo | Valor,17,Código único | REQ-NF-009
+41,41,Ficha de requisito REQ-NF-010,Campo | Valor,17,Código único | REQ-NF-010
+42,42,Ficha de requisito REQ-NF-011,Campo | Valor,17,Código único | REQ-NF-011
+43,43,Ficha de requisito REQ-NF-012,Campo | Valor,17,Código único | REQ-NF-012
+44,44,Ficha de requerimiento REQ-SEC-001,Campo | Valor,17,Código único | REQ-SEC-001
+45,45,Ficha de requerimiento REQ-SEC-002,Campo | Valor,17,Código único | REQ-SEC-002
+46,46,Ficha de requerimiento REQ-SEC-003,Campo | Valor,17,Código único | REQ-SEC-003
+47,47,Ficha de requerimiento REQ-SEC-004,Campo | Valor,17,Código único | REQ-SEC-004
+48,48,Ficha de requerimiento REQ-SEC-005,Campo | Valor,17,Código único | REQ-SEC-005
+49,49,Ficha de requerimiento REQ-SEC-006,Campo | Valor,17,Código único | REQ-SEC-006
+50,50,Ficha de requerimiento REQ-SEC-007,Campo | Valor,17,Código único | REQ-SEC-007
+51,51,Ficha de requisito REQ-SEC-008,Campo | Valor,17,Código único | REQ-SEC-008
+52,52,Ficha de requisito REQ-SEC-009,Campo | Valor,17,Código único | REQ-SEC-009
+53,53,Ficha de requisito REQ-SEC-010,Campo | Valor,17,Código único | REQ-SEC-010
+54,54,Ficha de requerimiento REQ-MANT-001,Campo | Valor,17,Código único | REQ-MANT-001
+55,55,Ficha de requerimiento REQ-MANT-002,Campo | Valor,17,Código único | REQ-MANT-002
+56,56,Ficha de requerimiento REQ-MANT-003,Campo | Valor,17,Código único | REQ-MANT-003
+57,57,Ficha de requerimiento REQ-MANT-004,Campo | Valor,17,Código único | REQ-MANT-004
+58,58,Ficha de requerimiento REQ-MANT-005,Campo | Valor,17,Código único | REQ-MANT-005
+59,59,Ficha de requerimiento REQ-MANT-006,Campo | Valor,17,Código único | REQ-MANT-006
+60,60,Ficha de requerimiento REQ-MANT-007,Campo | Valor,17,Código único | REQ-MANT-007
+61,61,Ficha de requerimiento REQ-MANT-008,Campo | Valor,17,Código único | REQ-MANT-008
+62,62,Ficha de requisito REQ-MANT-009,Campo | Valor,17,Código único | REQ-MANT-009
+63,63,Ficha de requisito REQ-MANT-010,Campo | Valor,17,Código único | REQ-MANT-010
+64,64,Ficha de requisito REQ-MANT-011,Campo | Valor,17,Código único | REQ-MANT-011
+65,65,Ficha de requisito REQ-MANT-012,Campo | Valor,17,Código único | REQ-MANT-012
+66,66,Ficha de requisito REQ-MANT-013,Campo | Valor,17,Código único | REQ-MANT-013
+67,67,Ficha de requisito REQ-MANT-014,Campo | Valor,17,Código único | REQ-MANT-014
+68,68,Ficha de requisito REQ-MANT-015,Campo | Valor,17,Código único | REQ-MANT-015
+69,69,Restricciones técnicas,Código | Restricción | Fuente | Impacto,6,RST-001 | No se declara V2 como implementación funcional aprobada hasta BL-002. | BL-001 | Todos los requerimientos quedan pendientes de diseño/validación posterior.
+70,70,Supuestos,Código | Supuesto | Fuente | Validación posterior,5,SUP-001 | El proyecto se ejecuta en entorno controlado de laboratorio. | DOC-01 | DOC-04 y guía de demo.
+71,71,Dependencias,Código | Dependencia | Tipo | Relación con DOC-02,8,DEP-001 | DOC-03 Arquitectura de la Solución | Documento futuro | Debe diseñar cada requisito aprobado.
+72,72,Criterios de aceptación del DOC-02,Código | Criterio | Resultado requerido | Estado,6,"DOC02-AC-01 | Auditoría de entrada documentada | Fuentes, hallazgos y decisiones visibles. | Cumplido en DOC-02 v0.1"
+73,73,Registro maestro de requerimientos,Código | Nombre | Categoría | Prioridad | Fuente principal,34,REQ-F-004 | Observación sintética del sitio vigilado | Funcional | Alta | FA-001 DOC-01 Propósito/Alcance; FA-002 DOC-00 Flujo operacional; FA-007 v2 README.
+74,74,Matriz Objetivos ↔ Requerimientos,Objetivo | Descripción | Requerimientos vinculados | Fuente,6,"OBJ-01 | Identificar requerimientos funcionales, no funcionales, defensivos y documentales. | REQ-F-004 a REQ-F-024; REQ-NF-001 a REQ-NF-008; REQ-SEC-001 a REQ-SEC-007; REQ-MANT-001 a REQ-MANT-008 | DOC-01 v0.4"
+75,75,Matriz Requerimientos ↔ Componentes,Requisito | Componente relacionado | Estado componente | Observación,34,REQ-F-004 | v2/playwright-monitor o v2/observability (pendiente de implementación V2). | Pendiente V2 / candidato condicionado | No implica que el monitor legacy esté aprobado; su uso requiere checklist de entrada.
+76,76,Matriz Requerimientos ↔ Arquitectura (DOC-03),Requisito | DOC-03 esperado | Tipo de diseño | Estado,34,"REQ-F-004 | DOC-03 sección Observabilidad sintética / Diseño del monitor. | Vista, módulo, contrato o política según requisito | Pendiente; DOC-03 bloqueado hasta auditoría DOC-02"
+77,77,Matriz Requerimientos ↔ Casos de Prueba (DOC-04),Requisito | Caso esperado | Criterio base | Estado,34,REQ-F-004 | TEST-001 esperado en DOC-04. | Una ejecución controlada registra resultado de observación y deja evidencia trazada al requisito. | Pendiente DOC-04
+78,78,Matriz Requerimientos ↔ Evidencias (EVD-XXX),Requisito | Evidencia esperada | Hash | Estado,34,"REQ-F-004 | EVD-001 esperada con metadatos, resultado y hash SHA-256 cuando aplique. | SHA-256 cuando aplique según EST-001 | Pendiente generación EVD"
+79,79,Matriz Requerimientos ↔ Informe Final (DOC-09),Requisito | Sección esperada DOC-09 | Uso en informe | Estado,34,"REQ-F-004 | Capítulo de solución propuesta / validación funcional | Demostrar alcance, límite o validación | Pendiente DOC-09"
+80,80,Matriz Requerimientos ↔ Presentación de Defensa,Requisito | Uso esperado en defensa | Evidencia de apoyo | Estado,34,REQ-F-004 | Demostración de flujo operacional controlado | EVD-001 | Pendiente guía de demo
+81,81,Registro maestro de requisitos v1.1,Requisito | Nombre | Categoría | Prioridad | Estado,61,REQ-F-004 | Observación sintética del sitio vigilado | Funcional | Alta | Propuesto v1.1; pendiente de aprobación.
+82,82,Matriz Objetivos ↔ Requisitos v1.1,Requisito | Objetivo(s) | Justificación de vínculo,61,REQ-F-004 | OBJ-01/OBJ-02 | Contribuye al objetivo general y a la trazabilidad verificable del prototipo.
+83,83,Matriz Requisitos ↔ Componentes ↔ Arquitectura v1.1,Requisito | Componente | Diseño asociado | Estado,61,REQ-F-004 | v2/playwright-monitor o v2/observability (pendiente de implementación V2). | DOC-03 sección Observabilidad sintética / Diseño del monitor. | Propuesto v1.1; pendiente de aprobación.
+84,84,Matriz Requisitos ↔ Pruebas ↔ Evidencias v1.1,Requisito | Caso de prueba esperado | Evidencia esperada | Estado,61,"REQ-F-004 | TEST-001 esperado en DOC-04. | EVD-001 esperada con metadatos, resultado y hash SHA-256 cuando aplique. | Propuesto v1.1; pendiente de aprobación."
+85,85,Matriz Requisitos ↔ Informe Final ↔ Defensa v1.1,Requisito | Uso esperado en DOC-09 | Uso esperado en defensa,61,"REQ-F-004 | Demostrar alcance, validación o límite trazable. | Mostrar evidencia o límite real según categoría."
+86,86,Historial de ficha REQ-F-009,Campo | Valor,17,Código único | Histórico — REQ-F-009
+87,87,Historial de ficha REQ-F-010,Campo | Valor,17,Código único | Histórico — REQ-F-010
+88,88,Matriz de equivalencia de identificadores REQ,ID anterior | ID nuevo | Tratamiento,63,REQ-F-012 | REQ-F-001 | Reordenamiento de flujo o reclasificación histórica; conservar referencia en artefactos derivados.

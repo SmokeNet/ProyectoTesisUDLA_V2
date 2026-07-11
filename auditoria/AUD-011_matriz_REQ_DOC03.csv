@@ -1,0 +1,62 @@
+﻿requisito,nombre_DOC02_v1.1,nombre_DOC03_v1.0,cobertura_nominal,cobertura_semantica,estado
+REQ-F-001,Administración de perfil de servicio monitoreado,Observación sintética del sitio vigilado,Sí,No,Pendiente SDC/DOC-03
+REQ-F-002,Ejecución manual de observación,Detección de incidentes operacionales,Sí,No,Pendiente SDC/DOC-03
+REQ-F-003,Ejecución periódica condicionada,Registro persistente de eventos en SQL,Sí,No,Pendiente SDC/DOC-03
+REQ-F-004,Observación sintética del sitio vigilado,"API de eventos, métricas, evidencias y estado",Sí,No,Pendiente SDC/DOC-03
+REQ-F-005,Captura estructurada del resultado de observación,"Dashboard de estado, incidentes y remediaciones",Sí,No,Pendiente SDC/DOC-03
+REQ-F-006,Detección de incidentes operacionales,Generación de evidencias verificables,Sí,No,Pendiente SDC/DOC-03
+REQ-F-007,Gestión del ciclo de vida de incidentes,Remediación segura con revalidación,Sí,No,Pendiente SDC/DOC-03
+REQ-F-008,Registro persistente de eventos e incidentes,Escalamiento de eventos no remediables,Sí,No,Pendiente SDC/DOC-03
+REQ-F-009,Persistencia histórica de observaciones,Promoción controlada de componentes legacy,Sí,No,Pendiente SDC/DOC-03
+REQ-F-010,Persistencia de acciones y resultados posteriores,Demo controlada end-to-end,Sí,No,Pendiente SDC/DOC-03
+REQ-F-011,Remediación segura,Gestión limitada de respaldo operativo,Sí,No,Pendiente SDC/DOC-03
+REQ-F-012,Revalidación automática posterior a respuesta,,No,No,Pendiente SDC/DOC-03
+REQ-F-013,Escalamiento de eventos no remediables,,No,No,Pendiente SDC/DOC-03
+REQ-F-014,Notificación interna auditable,,No,No,Pendiente SDC/DOC-03
+REQ-F-015,Generación de evidencias verificables,,No,No,Pendiente SDC/DOC-03
+REQ-F-016,API de eventos y estado,,No,No,Pendiente SDC/DOC-03
+REQ-F-017,API de salud y estado actual,,No,No,Pendiente SDC/DOC-03
+REQ-F-018,API de consulta de observaciones e incidentes,,No,No,Pendiente SDC/DOC-03
+REQ-F-019,API de acciones y evidencias,,No,No,Pendiente SDC/DOC-03
+REQ-F-020,API de métricas calculadas,,No,No,Pendiente SDC/DOC-03
+REQ-F-021,Dashboard de estado e incidentes,,No,No,Pendiente SDC/DOC-03
+REQ-F-022,Dashboard de historial y detalle,,No,No,Pendiente SDC/DOC-03
+REQ-F-023,"Dashboard de acciones, evidencia y procedencia",,No,No,Pendiente SDC/DOC-03
+REQ-F-024,Gestión limitada de respaldo operativo,,No,No,Pendiente SDC/DOC-03
+REQ-MANT-001,Documentación técnica y operacional,Documentación técnica y operacional,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-MANT-002,Versionamiento y control de cambios,Versionamiento y control de cambios,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-MANT-003,Bitácora y logging operacional,Bitácora y logging operacional,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-MANT-004,Facilidad de actualización modular,Facilidad de actualización modular,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-MANT-005,Respaldo y conservación de histórico,Respaldo y conservación de histórico,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-MANT-006,Procedimientos de mantenimiento y soporte,Procedimientos de mantenimiento y soporte,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-MANT-007,Monitoreo y soporte de estado posterior,Monitoreo y soporte de estado posterior,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-MANT-008,Continuidad operacional documentada y acotada,Continuidad operacional documentada y acotada,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-MANT-009,Promoción controlada de componentes legacy,,No,No,Pendiente SDC/DOC-03
+REQ-MANT-010,Procedimiento de demostración end-to-end,,No,No,Pendiente SDC/DOC-03
+REQ-MANT-011,Migraciones y respaldo controlado de datos,,No,No,Pendiente SDC/DOC-03
+REQ-MANT-012,Retención y limpieza controlada,,No,No,Pendiente SDC/DOC-03
+REQ-MANT-013,Extensión controlada de capacidades,,No,No,Pendiente SDC/DOC-03
+REQ-MANT-014,Gestión de dependencias y reversión,,No,No,Pendiente SDC/DOC-03
+REQ-MANT-015,Continuidad del conocimiento técnico,,No,No,Pendiente SDC/DOC-03
+REQ-NF-001,Trazabilidad integral,Trazabilidad integral,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-NF-002,Reproducibilidad técnica con Git y Docker,Reproducibilidad técnica con Git y Docker,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-NF-003,Modularidad de arquitectura,Modularidad de arquitectura,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-NF-004,"Coherencia entre documentación, código y evidencias","Coherencia entre documentación, código y evidencias",Sí,Sí,Referencia compatible; implementación pendiente
+REQ-NF-005,Evidencia objetiva y verificable,Evidencia objetiva y verificable,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-NF-006,Limitación explícita de alcance,Limitación explícita de alcance,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-NF-007,Evaluabilidad por criterios de aceptación,Evaluabilidad por criterios de aceptación,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-NF-008,Usabilidad y claridad de visualización para defensa,Usabilidad y claridad de visualización para defensa,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-NF-009,Configuración externa validada,,No,No,Pendiente SDC/DOC-03
+REQ-NF-010,Calidad y consistencia temporal de datos,,No,No,Pendiente SDC/DOC-03
+REQ-NF-011,Gobierno de métricas medidas,,No,No,Pendiente SDC/DOC-03
+REQ-NF-012,Diagnóstico y uso acotado de recursos,,No,No,Pendiente SDC/DOC-03
+REQ-SEC-001,Ejecución en entorno controlado,Ejecución en entorno controlado,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-SEC-002,Prohibición de acciones destructivas,Prohibición de acciones destructivas,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-SEC-003,Detección defensiva de patrones comunes,Detección defensiva de patrones comunes,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-SEC-004,Escalamiento seguro ante incertidumbre,Escalamiento seguro ante incertidumbre,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-SEC-005,Integridad de evidencias,Integridad de evidencias,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-SEC-006,Control de capacidades defensivas no demostradas,Control de capacidades defensivas no demostradas,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-SEC-007,Comunicación honesta de límites defensivos,Comunicación honesta de límites defensivos,Sí,Sí,Referencia compatible; implementación pendiente
+REQ-SEC-008,Protección de credenciales y secretos,,No,No,Pendiente SDC/DOC-03
+REQ-SEC-009,Validación segura de solicitudes y errores,,No,No,Pendiente SDC/DOC-03
+REQ-SEC-010,Exposición mínima y control de solicitudes,,No,No,Pendiente SDC/DOC-03

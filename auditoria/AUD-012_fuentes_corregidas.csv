@@ -1,0 +1,62 @@
+﻿id,fuentes_vigentes,validacion
+REQ-F-001,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-002,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-003,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-004,FA-001 DOC-01 Propósito/Alcance; FA-002 DOC-00 Flujo operacional; FA-007 v2 README.,FA formal; FI obsoleta eliminada
+REQ-F-005,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-006,FA-001 DOC-01 Propósito/Objetivo general; FA-002 DOC-00 Flujo operacional.,FA formal; FI obsoleta eliminada
+REQ-F-007,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-008,FA-001 DOC-01 Propósito/Alcance; FA-009 AUD-003 MySQL/persistencia.,FA formal; FI obsoleta eliminada
+REQ-F-009,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-010,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-011,FA-002 DOC-00 Flujo operacional; FA-001 DOC-01 Entregables.,FA formal; FI obsoleta eliminada
+REQ-F-012,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-013,FA-001 DOC-01 Entregables; FA-008 Checklist entrada; FA-009 AUD-003 Remediación.,FA formal; FI obsoleta eliminada
+REQ-F-014,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-015,FA-003 EST-001 Reglas para evidencias; FA-001 DOC-01 Propósito/Criterios de éxito.,FA formal; FI obsoleta eliminada
+REQ-F-016,FA-001 DOC-01 Tabla de entregables; FA-009 AUD-003 API FastAPI.,FA formal; FI obsoleta eliminada
+REQ-F-017,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-018,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-019,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-020,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-021,FA-001 DOC-01 Tabla de entregables; FA-009 AUD-003 Dashboard.,FA formal; FI obsoleta eliminada
+REQ-F-022,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-023,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-F-024,FA-001 DOC-01 Exclusiones; FA-009 AUD-003 Continuidad/sitio respaldo.,FA formal; FI obsoleta eliminada
+REQ-MANT-001,FA-003 EST-001 REQ-MANT; FA-004 DOC-000 Catálogo DOC-07.,FA formal; FI obsoleta eliminada
+REQ-MANT-002,FA-003 EST-001 Estados/versionado; FA-002 DOC-00 Control de cambios.,FA formal; FI obsoleta eliminada
+REQ-MANT-003,FA-003 EST-001 REQ-MANT; FA-001 DOC-01 Antecedentes/Propósito.,FA formal; FI obsoleta eliminada
+REQ-MANT-004,FA-002 DOC-00 Gobierno legacy; FA-005 BL-001; FA-008 Checklist entrada.,FA formal; FI obsoleta eliminada
+REQ-MANT-005,FA-004 DOC-000 Principios; FA-005 BL-001; FA-009 AUD-003.,FA formal; FI obsoleta eliminada
+REQ-MANT-006,FA-003 EST-001 REQ-MANT; FA-001 DOC-01 Entregables/Riesgos.,FA formal; FI obsoleta eliminada
+REQ-MANT-007,FA-002 DOC-00 Flujo operacional; FA-003 EST-001 Checklist.,FA formal; FI obsoleta eliminada
+REQ-MANT-008,FA-001 DOC-01 Exclusiones; FA-009 AUD-003 Continuidad/sitio respaldo.,FA formal; FI obsoleta eliminada
+REQ-MANT-009,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-MANT-010,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-MANT-011,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-MANT-012,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-MANT-013,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-MANT-014,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-MANT-015,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-NF-001,FA-003 EST-001 Trazabilidad; FA-002 DOC-00 Principios.,FA formal; FI obsoleta eliminada
+REQ-NF-002,FA-005 BL-001 Principios/Criterios; FA-001 DOC-01 Entregables.,FA formal; FI obsoleta eliminada
+REQ-NF-003,FA-001 DOC-01 Objetivos/Alcance; FA-007 v2 README Estructura objetivo.,FA formal; FI obsoleta eliminada
+REQ-NF-004,FA-005 BL-001 Principios; FA-004 DOC-000 Propósito/Reglas.,FA formal; FI obsoleta eliminada
+REQ-NF-005,FA-003 EST-001 Reglas evidencias; FA-001 DOC-01 Objetivo específico.,FA formal; FI obsoleta eliminada
+REQ-NF-006,FA-001 DOC-01 Exclusiones; FA-005 BL-001 Principios.,FA formal; FI obsoleta eliminada
+REQ-NF-007,FA-003 EST-001 Checklist; FA-002 DOC-00 Gobierno de calidad.,FA formal; FI obsoleta eliminada
+REQ-NF-008,FA-001 DOC-01 Entregables/Criterios.,FA formal; FI obsoleta eliminada
+REQ-NF-009,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-NF-010,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-NF-011,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-NF-012,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-SEC-001,FA-001 DOC-01 Supuestos/Exclusiones.,FA formal; FI obsoleta eliminada
+REQ-SEC-002,FA-001 DOC-01 Restricciones; FA-008 Checklist; FA-003 EST-001 Checklist.,FA formal; FI obsoleta eliminada
+REQ-SEC-003,FA-001 DOC-01 Propósito; FA-003 EST-001 Codificación; FA-005 BL-001 Exclusiones.,FA formal; FI obsoleta eliminada
+REQ-SEC-004,FA-001 DOC-01 Entregables; FA-008 Checklist.,FA formal; FI obsoleta eliminada
+REQ-SEC-005,FA-003 EST-001 Reglas evidencias; FA-004 DOC-000 Principios.,FA formal; FI obsoleta eliminada
+REQ-SEC-006,FA-001 DOC-01 Exclusiones; FA-005 BL-001 Exclusiones; FA-009 AUD-003.,FA formal; FI obsoleta eliminada
+REQ-SEC-007,FA-005 BL-001 Principios; FA-001 DOC-01 Exclusiones.,FA formal; FI obsoleta eliminada
+REQ-SEC-008,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-SEC-009,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
+REQ-SEC-010,FA-011 Solicitud de ampliación DOC-02; FA-007 v2/README; FA-010 estado real del repositorio; FA-009 verificación de legacy como antecedente no aprobado.,FA formal; FI obsoleta eliminada
