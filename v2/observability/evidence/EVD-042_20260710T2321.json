@@ -1,0 +1,13 @@
+{
+  "codigo": "EVD-042",
+  "requisito": "REQ-F-017",
+  "test": "TEST-042",
+  "fecha_hora": "2026-07-10T23:21:00-04:00",
+  "escenario": "Health y estado actual con API y MySQL en Docker",
+  "componente": "v2/api",
+  "resultado_esperado": "Liveness, readiness y estado responden HTTP 200 usando conexión MySQL real",
+  "resultado_obtenido": "health/live status ok; health/ready database mysql; api/v1/status source measured y componentes api/database ok",
+  "estado": "aprobado",
+  "procedencia": "feature/REQ-NF-002-implementacion-v2",
+  "commit": "pendiente"
+}

@@ -1,0 +1,14 @@
+{
+  "codigo": "EVD-013",
+  "requisito": "REQ-NF-002",
+  "test": "TEST-013",
+  "fecha_hora": "2026-07-10T23:15:00-04:00",
+  "escenario": "Validación estática de reproducibilidad Docker Compose",
+  "componente": "v2/docker",
+  "resultado_esperado": "Docker Compose resuelve configuración, servicios, redes y volumen desde archivos versionables",
+  "resultado_obtenido": "docker compose config aprobado; servicios resueltos: mysql, api y sitio-vigilado",
+  "estado": "parcial",
+  "limitacion": "Build, up, health checks, persistencia MySQL y reconstrucción limpia no ejecutados por Docker Engine detenido",
+  "procedencia": "feature/REQ-NF-002-implementacion-v2",
+  "commit": "pendiente"
+}

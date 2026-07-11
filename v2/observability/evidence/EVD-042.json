@@ -1,0 +1,14 @@
+{
+  "codigo": "EVD-042",
+  "requisito": "REQ-F-017",
+  "test": "TEST-042",
+  "fecha_hora": "2026-07-10T23:15:00-04:00",
+  "escenario": "API de salud y estado actual en entorno local aislado",
+  "componente": "v2/api",
+  "resultado_esperado": "Liveness y readiness responden HTTP 200 y consultan una base real del entorno de prueba",
+  "resultado_obtenido": "pytest: test_liveness_and_database_readiness aprobado; API, readiness y fuente measured verificadas con SQLite aislado",
+  "estado": "aprobado_en_entorno_unitario",
+  "limitacion": "La conexión MySQL dentro de Docker permanece pendiente porque Docker Desktop no está iniciado",
+  "procedencia": "feature/REQ-NF-002-implementacion-v2",
+  "commit": "pendiente"
+}

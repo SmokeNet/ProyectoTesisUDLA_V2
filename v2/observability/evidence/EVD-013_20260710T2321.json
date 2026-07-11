@@ -1,0 +1,14 @@
+{
+  "codigo": "EVD-013",
+  "requisito": "REQ-NF-002",
+  "test": "TEST-013",
+  "fecha_hora": "2026-07-10T23:21:00-04:00",
+  "escenario": "Build y ejecución reproducible de Vertical Slice 1 con Docker Compose",
+  "componente": "v2/docker",
+  "resultado_esperado": "MySQL, API y sitio vigilado se construyen, inician y alcanzan estado healthy",
+  "resultado_obtenido": "Build completado; mysql, api y sitio-vigilado healthy; API en 18000 y sitio en 18080 para evitar colisión con legacy",
+  "estado": "aprobado",
+  "procedencia": "feature/REQ-NF-002-implementacion-v2",
+  "commit": "pendiente",
+  "observacion": "El entorno legacy permaneció sin modificaciones"
+}

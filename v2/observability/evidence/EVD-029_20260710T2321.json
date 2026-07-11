@@ -1,0 +1,13 @@
+{
+  "codigo": "EVD-029",
+  "requisito": "REQ-MANT-003",
+  "test": "TEST-029",
+  "fecha_hora": "2026-07-10T23:21:00-04:00",
+  "escenario": "Bitácora y logging operacional del núcleo V2",
+  "componente": "v2/api y MySQL",
+  "resultado_esperado": "Logs operacionales sin secretos y registro SQL persistente tras reinicio",
+  "resultado_obtenido": "115 líneas revisadas, 0 marcadores sensibles; audit_events persistence_test=1 antes y después de reiniciar MySQL/API",
+  "estado": "aprobado_para_slice_1",
+  "procedencia": "feature/REQ-NF-002-implementacion-v2",
+  "commit": "pendiente"
+}

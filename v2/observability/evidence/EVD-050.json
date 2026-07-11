@@ -1,0 +1,14 @@
+{
+  "codigo": "EVD-050",
+  "requisito": "REQ-NF-009",
+  "test": "TEST-050",
+  "fecha_hora": "2026-07-10T23:15:00-04:00",
+  "escenario": "Validación de configuración externa",
+  "componente": "v2/api/app/config.py",
+  "resultado_esperado": "La configuración válida inicia y configuraciones inseguras son rechazadas sin revelar secretos",
+  "resultado_obtenido": "Tres pruebas aprobadas: entorno aislado válido, API_WRITE_KEY productiva corta rechazada y CORS wildcard rechazado",
+  "estado": "aprobado_en_entorno_unitario",
+  "limitacion": "La configuración productiva será revalidada al iniciar Docker Desktop",
+  "procedencia": "feature/REQ-NF-002-implementacion-v2",
+  "commit": "pendiente"
+}

@@ -1,58 +1,54 @@
-# V2 — Reconstrucción oficial del prototipo
+# V2 — Ecosistema de observabilidad y auto-remediación
 
-## Título oficial
+## Fuente normativa
 
-“Diseño e implementación de un ecosistema de observabilidad sintética y auto-remediación autónoma de servicios críticos mediante tecnología RPA y persistencia SQL”
+- DOC-02 v1.2 — Requirements Baseline.
+- DOC-03 v1.1 — Architecture Baseline.
+- BL-002 v0.1 — baseline documental para implementación.
 
-## Objetivo general
+## Objetivo
 
-Diseñar e implementar un prototipo de ecosistema de observabilidad sintética, registro persistente, respuesta automatizada segura y soporte a continuidad operacional para servicios críticos, manteniendo trazabilidad técnica y documental mediante una estructura SGDP.
-
-## Objetivos específicos
-
-- Identificar requisitos operacionales, defensivos y documentales del ecosistema.
-- Analizar riesgos, límites y capacidades reales del prototipo.
-- Diseñar una arquitectura modular para observación, detección, registro, remediación, revalidación y evidencia.
-- Implementar componentes técnicos de forma incremental y trazable.
-- Evaluar la solución mediante pruebas, evidencias y criterios de aceptación verificables.
-
-## Alcance inicial
-
-La V2 parte como raíz limpia. No contiene todavía una copia masiva de código V1. Cada componente ingresará solo cuando cumpla la checklist de entrada definida para la reconstrucción.
-
-## Tecnologías previstas
-
-- Python / FastAPI.
-- MySQL.
-- Docker Compose.
-- Playwright o monitor sintético equivalente.
-- Dashboard web.
-- Scripts/adaptadores para automatización controlada.
-- Evidencias con hash SHA-256.
-
-## Ciclo metodológico
-
-`Identificar → Analizar → Diseñar → Implementar → Evaluar`
-
-Este ciclo ordena el desarrollo académico y técnico de la V2.
+Implementar un prototipo modular de observación sintética, registro persistente, respuesta automatizada segura, revalidación y evidencia verificable. La solución no reemplaza un WAF, SIEM, SOC ni plataforma empresarial de continuidad.
 
 ## Flujo operacional
 
 `Observación → Detección → Registro → Remediación → Revalidación → Evidencia`
 
-Este flujo describe el comportamiento esperado del ecosistema cuando esté en ejecución.
+## Estado real
 
-## Estado actual
+Vertical Slice 1 en desarrollo.
 
-Estado: raíz inicial creada.
+Ejecutado y validado localmente:
 
-La V2 aún no debe considerarse implementación funcional. Es una base ordenada para reconstrucción gradual.
+- API FastAPI con liveness, readiness y estado consolidado.
+- Configuración externa con validaciones negativas.
+- Esquema SQLAlchemy y persistencia local tras reinicio del motor.
+- Sitio vigilado local con HTTP 200 y contenido esperado.
+- Docker Compose validado estáticamente para MySQL, API y sitio vigilado.
+- Cinco pruebas automatizadas aprobadas.
+- EVD-013, EVD-042 y EVD-050 con manifiesto SHA-256 válido.
 
-## Próximos pasos
+Pendiente: Docker Desktop está detenido. No se ha ejecutado build, MySQL real, persistencia de volumen ni reconstrucción limpia. La V2 aún no constituye baseline funcional.
 
-1. Aprobar rama y tag histórico.
-2. Definir requisitos V2 codificados.
-3. Diseñar arquitectura objetivo.
-4. Seleccionar componentes V1 reutilizables mediante matriz de herencia.
-5. Migrar componente por componente con pruebas y evidencias.
-6. Validar Docker, API, dashboard, MySQL, monitor y remediación antes de commit/push final.
+## Estructura
+
+- `api/`: contratos FastAPI y persistencia.
+- `database/`: inicialización controlada del esquema.
+- `docker/`: despliegue reproducible.
+- `sitio-vigilado/`: objetivo HTTP local controlado.
+- `observability/`: configuración, reglas, logging y evidencias.
+- `tests/`: pruebas automatizadas.
+- `scripts/`: automatización y trazabilidad.
+- `BACKLOG_V2.csv`: estado real de los 61 requisitos.
+
+## Pruebas locales
+
+```powershell
+$env:PYTHONPATH='v2'
+v2\.venv\Scripts\python.exe -m pytest v2\tests -q
+docker compose --env-file v2/docker/.env.example -f v2/docker/docker-compose.yml config --quiet
+```
+
+## Despliegue
+
+Consulte [OPERACION.md](OPERACION.md). Copie `.env.example` como `.env`, sustituya todos los valores `change_this_*` por secretos locales y nunca versione ese archivo.
