@@ -13,6 +13,7 @@
 - Completada: `REQ_IMPLEMENTATION_STATUS.csv` generado desde AUD-012 y `BACKLOG_V2.csv`.
 - Resultado: 61 REQ; 17 validados con evidencia identificada, 6 en desarrollo y 38 no iniciados.
 - Brechas: `REQ_GAP_ANALYSIS.md` identifica E2E/reconstrucción limpia, persistencia/evidencias, controles defensivos, periodicidad, métricas, continuidad y respaldo como camino crítico.
+- Validación de cierre de fase: `v2/.venv/Scripts/python.exe -m pytest tests -q` ejecutado desde `v2`; 14 aprobadas y una advertencia de deprecación de Starlette, sin fallos.
 
 ## Próximo paso
 
