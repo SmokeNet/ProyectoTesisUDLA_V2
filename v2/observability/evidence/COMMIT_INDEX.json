@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-07-10T23:25:00-04:00",
+  "purpose": "Vinculación inmutable de evidencias del Vertical Slice 1 con el commit que las incorpora",
+  "commit": "05983c2",
+  "evidences": [
+    "EVD-013.json",
+    "EVD-013_20260710T2321.json",
+    "EVD-029_20260710T2321.json",
+    "EVD-042.json",
+    "EVD-042_20260710T2321.json",
+    "EVD-050.json"
+  ],
+  "note": "Las evidencias individuales no se modificaron tras su inclusión en MANIFEST.sha256."
+}
