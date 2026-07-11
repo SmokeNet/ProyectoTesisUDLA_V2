@@ -1,0 +1,12 @@
+{
+  "codigo": "EVD-002",
+  "requisito": "REQ-F-006",
+  "test": "TEST-002",
+  "fecha_hora": "2026-07-10T23:37:34-04:00",
+  "escenario": "Detección operacional por reglas",
+  "componente": "observability.rules",
+  "resultado_obtenido": "Reglas clasificaron observation_healthy, content_mismatch y network_error; resultados persistidos en MySQL",
+  "estado": "aprobado_en_laboratorio",
+  "procedencia": "Docker Compose V2",
+  "commit": "pendiente"
+}

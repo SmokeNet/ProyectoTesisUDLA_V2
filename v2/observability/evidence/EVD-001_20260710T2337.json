@@ -1,0 +1,12 @@
+{
+  "codigo": "EVD-001",
+  "requisito": "REQ-F-004",
+  "test": "TEST-001",
+  "fecha_hora": "2026-07-10T23:37:34-04:00",
+  "escenario": "Observación sintética de sitio interno controlado",
+  "componente": "observability.monitor",
+  "resultado_obtenido": "sitio-v2 healthy; HTTP 200; contenido esperado presente; 49 ms observados",
+  "estado": "aprobado_en_laboratorio",
+  "procedencia": "Docker Compose V2",
+  "commit": "pendiente"
+}

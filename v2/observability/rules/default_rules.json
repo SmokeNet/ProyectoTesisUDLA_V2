@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "scope": "operational synthetic monitoring only",
+  "rules": [
+    {"id": "RULE-OBS-001", "when": "http_2xx_or_3xx_and_expected_content", "result": "observation_healthy"},
+    {"id": "RULE-OBS-002", "when": "expected_content_absent", "result": "content_mismatch"},
+    {"id": "RULE-OBS-003", "when": "request_timeout", "result": "timeout"},
+    {"id": "RULE-OBS-004", "when": "http_4xx_or_5xx", "result": "http_error"},
+    {"id": "RULE-OBS-005", "when": "network_error", "result": "network_error"}
+  ]
+}

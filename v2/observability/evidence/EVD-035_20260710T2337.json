@@ -1,0 +1,12 @@
+{
+  "codigo": "EVD-035",
+  "requisito": "REQ-F-001",
+  "test": "TEST-035",
+  "fecha_hora": "2026-07-10T23:37:34-04:00",
+  "escenario": "Administración de perfil monitoreado",
+  "componente": "API / services",
+  "resultado_obtenido": "Perfil sitio-v2 registrado con URL interna, texto esperado y timeout configurado",
+  "estado": "aprobado",
+  "procedencia": "Docker Compose V2",
+  "commit": "pendiente"
+}

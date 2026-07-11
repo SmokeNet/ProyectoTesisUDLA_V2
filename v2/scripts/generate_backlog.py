@@ -11,6 +11,11 @@ SOURCE = ROOT / "auditoria" / "AUD-012_inventario_requisitos.csv"
 TARGET = ROOT / "v2" / "BACKLOG_V2.csv"
 
 IN_PROGRESS = {
+    "REQ-F-001": "Perfil monitoreado creado y ejecutado en Docker.",
+    "REQ-F-002": "Ejecución manual implementada y probada en Docker.",
+    "REQ-F-004": "Monitor sintético HTTP interno implementado y ejecutado.",
+    "REQ-F-005": "Resultado estructurado persistido en MySQL.",
+    "REQ-F-006": "Reglas operacionales auditables ejecutadas en Docker.",
     "REQ-F-008": "Esquema inicial y bitácora mínima creados; MySQL Docker pendiente.",
     "REQ-F-009": "Persistencia SQL diseñada e implementada; MySQL Docker pendiente.",
     "REQ-F-017": "Health y estado ejecutados con SQLite aislado; EVD-042; MySQL pendiente.",
@@ -25,6 +30,11 @@ IN_PROGRESS = {
 }
 
 WITH_EVIDENCE = {
+    "REQ-F-001": "EVD-035",
+    "REQ-F-002": "EVD-036",
+    "REQ-F-004": "EVD-001",
+    "REQ-F-005": "EVD-038",
+    "REQ-F-006": "EVD-002",
     "REQ-F-017": "EVD-042",
     "REQ-NF-002": "EVD-013",
     "REQ-NF-009": "EVD-050",
