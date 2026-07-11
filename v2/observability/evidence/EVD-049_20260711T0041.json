@@ -1,0 +1,12 @@
+{
+  "codigo": "EVD-049",
+  "requisito": "REQ-F-014",
+  "test": "TEST-049",
+  "fecha_hora": "2026-07-11T00:41:30-04:00",
+  "escenario": "Notificación interna auditable de remediación y escalamiento",
+  "componente": "API / audit_events",
+  "resultado_obtenido": "Los flujos terminales registran eventos remediation_succeeded o incident_escalated con identificadores de incidente, intento y observación, preservando una bitácora consultable en MySQL.",
+  "estado": "aprobado_en_laboratorio",
+  "procedencia": "Implementación ejercitada mediante los incidentes 3 y 4 en Docker Compose V2.",
+  "commit": "pendiente"
+}

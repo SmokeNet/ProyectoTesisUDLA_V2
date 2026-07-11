@@ -16,19 +16,21 @@ Implementar un prototipo modular de observación sintética, registro persistent
 
 ## Estado real
 
-Vertical Slice 1 en desarrollo.
+Vertical Slices 1 a 3 validados en laboratorio Docker. La V2 sigue en construcción: esta evidencia no autoriza declarar cobertura total de DOC-02.
 
 Ejecutado y validado localmente:
 
 - API FastAPI con liveness, readiness y estado consolidado.
 - Configuración externa con validaciones negativas.
-- Esquema SQLAlchemy y persistencia local tras reinicio del motor.
-- Sitio vigilado local con HTTP 200 y contenido esperado.
-- Docker Compose validado estáticamente para MySQL, API y sitio vigilado.
-- Cinco pruebas automatizadas aprobadas.
-- EVD-013, EVD-042 y EVD-050 con manifiesto SHA-256 válido.
+- Esquema SQLAlchemy, observaciones, incidentes e intentos de remediación persistidos en MySQL.
+- Sitio vigilado local con estado saludable y degradación/restauración autenticada, solo para laboratorio.
+- Docker Compose reconstruido y validado con MySQL aislado, API y sitio vigilado saludables.
+- Monitor sintético HTTP, reglas de clasificación, deduplicación de incidentes y cierre verificado.
+- Remediación de lista blanca: `restore_controlled_site`; no existe acceso a Docker, SSH ni al sistema anfitrión desde la API.
+- Revalidación automática y escalamiento auditable cuando una acción no está permitida o no puede verificarse.
+- Trece pruebas automatizadas aprobadas y manifiesto SHA-256 verificado.
 
-Pendiente: Docker Desktop está detenido. No se ha ejecutado build, MySQL real, persistencia de volumen ni reconstrucción limpia. La V2 aún no constituye baseline funcional.
+Pendiente: dashboard, Security Watcher, métricas ampliadas y la cobertura restante del backlog. La V2 no se presenta como WAF, SIEM, SOC ni solución invulnerable.
 
 ## Estructura
 

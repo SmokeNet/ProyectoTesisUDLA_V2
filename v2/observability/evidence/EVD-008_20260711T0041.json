@@ -1,0 +1,12 @@
+{
+  "codigo": "EVD-008",
+  "requisito": "REQ-F-013",
+  "test": "TEST-008",
+  "fecha_hora": "2026-07-11T00:41:30-04:00",
+  "escenario": "Escalamiento de acción no permitida",
+  "componente": "API / remediacion / bitácora",
+  "resultado_obtenido": "Tras abrir el incidente 4 por content_mismatch, se solicitó delete_data. La lista blanca la rechazó con action_not_allowed, no ejecutó ninguna acción y dejó el incidente escalated. El sitio fue restaurado por el control de laboratorio para cerrar el escenario.",
+  "estado": "aprobado_en_laboratorio",
+  "procedencia": "Respuesta API de POST /api/v1/incidents/4/remediate; validación de política sin acción destructiva.",
+  "commit": "pendiente"
+}

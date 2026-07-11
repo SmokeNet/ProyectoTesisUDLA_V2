@@ -1,0 +1,12 @@
+{
+  "codigo": "EVD-048",
+  "requisito": "REQ-F-012",
+  "test": "TEST-048",
+  "fecha_hora": "2026-07-11T00:41:30-04:00",
+  "escenario": "Revalidación automática posterior a respuesta controlada",
+  "componente": "API / observability / remediacion",
+  "resultado_obtenido": "Después de restore_controlled_site, la API creó automáticamente la observación 10; fue healthy y quedó vinculada al intento de remediación como revalidation_observation_id.",
+  "estado": "aprobado_en_laboratorio",
+  "procedencia": "Respuesta de POST /api/v1/incidents/3/remediate y consulta de intentos por API.",
+  "commit": "pendiente"
+}

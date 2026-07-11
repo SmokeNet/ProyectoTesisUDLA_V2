@@ -35,6 +35,8 @@ class Settings:
     api_write_key: str
     database_url: str
     cors_allowed_origins: tuple[str, ...]
+    site_control_url: str
+    lab_control_token: str
 
     @classmethod
     def from_env(cls) -> "Settings":
@@ -44,8 +46,9 @@ class Settings:
             raise ConfigurationError("LOG_LEVEL no es válido")
 
         api_write_key = _required("API_WRITE_KEY")
-        if app_env != "test" and len(api_write_key) < 32:
-            raise ConfigurationError("API_WRITE_KEY debe tener al menos 32 caracteres")
+        lab_control_token = _required("LAB_CONTROL_TOKEN")
+        if app_env != "test" and (len(api_write_key) < 32 or len(lab_control_token) < 32):
+            raise ConfigurationError("API_WRITE_KEY y LAB_CONTROL_TOKEN deben tener al menos 32 caracteres")
 
         explicit_url = os.getenv("DATABASE_URL", "").strip()
         if explicit_url:
@@ -77,4 +80,7 @@ class Settings:
         origins = tuple(x.strip() for x in raw_origins.split(",") if x.strip())
         if not origins or any(origin == "*" for origin in origins):
             raise ConfigurationError("CORS_ALLOWED_ORIGINS debe contener orígenes explícitos")
-        return cls(app_env, log_level, api_write_key, database_url, origins)
+        site_control_url = os.getenv("SITE_CONTROL_URL", "http://sitio-vigilado:8080/control/restore").strip()
+        if not site_control_url.startswith("http://"):
+            raise ConfigurationError("SITE_CONTROL_URL debe usar HTTP interno controlado")
+        return cls(app_env, log_level, api_write_key, database_url, origins, site_control_url, lab_control_token)

@@ -1,0 +1,12 @@
+{
+  "codigo": "EVD-007",
+  "requisito": "REQ-F-011",
+  "test": "TEST-007",
+  "fecha_hora": "2026-07-11T00:41:30-04:00",
+  "escenario": "Remediación segura de alteración de contenido en laboratorio",
+  "componente": "API / remediacion / sitio-vigilado / MySQL",
+  "resultado_obtenido": "Una observación content_mismatch abrió el incidente 3. La acción permitida restore_controlled_site se ejecutó exclusivamente contra el endpoint interno autenticado del sitio de laboratorio y el incidente terminó resolved.",
+  "estado": "aprobado_en_laboratorio",
+  "procedencia": "Docker Compose V2 en puertos de laboratorio 18000 y 18080; respuesta API estructurada.",
+  "commit": "pendiente"
+}

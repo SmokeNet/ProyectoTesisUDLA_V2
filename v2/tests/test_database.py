@@ -15,6 +15,8 @@ def test_schema_and_persistence_survive_engine_restart(tmp_path: Path):
         api_write_key="test-key",
         database_url=f"sqlite+pysqlite:///{database_file.as_posix()}",
         cors_allowed_origins=("http://localhost:5500",),
+        site_control_url="http://site.test/control/restore",
+        lab_control_token="test-lab-control-key",
     )
     engine = build_engine(settings)
     initialize_schema(engine)

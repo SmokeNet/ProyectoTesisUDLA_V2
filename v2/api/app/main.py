@@ -15,10 +15,11 @@ from sqlalchemy.orm import Session
 from .config import ConfigurationError, Settings
 from .database import build_engine, check_database, initialize_schema, session_factory
 from .logging_config import configure_logging
-from .models import AuditEvent, Incident, Observation, Service, utc_now
-from observability.incidents import OPEN, RESOLVED, severity_for
+from .models import AuditEvent, Incident, Observation, RemediationAttempt, Service, utc_now
+from observability.incidents import ESCALATED, OPEN, RESOLVED, severity_for
 from observability.monitor import observe
 from observability.rules import classify
+from remediacion.engine import RemediationError, execute as execute_remediation
 
 
 settings = Settings.from_env()
@@ -67,6 +68,14 @@ class IncidentResolutionIn(BaseModel):
     observation_id: int = Field(ge=1)
 
 
+class RemediationIn(BaseModel):
+    """Acción solicitada para una remediación explícitamente permitida."""
+
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+
+    action: str = Field(pattern=r"^[a-z_]{3,80}$")
+
+
 class ServiceProfileUpdateIn(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
 
@@ -84,6 +93,25 @@ def require_write_key(x_api_key: str | None = Header(default=None)) -> None:
 
     if x_api_key is None or not secrets.compare_digest(x_api_key, settings.api_write_key):
         raise HTTPException(status_code=401, detail="invalid_write_key")
+
+
+def persist_revalidation(db: Session, service: Service) -> Observation:
+    """Revalida un servicio y conserva la observación para su trazabilidad."""
+    result = observe(service.target_url, service.expected_text, service.timeout_ms)
+    rule_result = classify(result)
+    observation = Observation(
+        service_id=service.id,
+        status=result.status,
+        http_status=result.http_status,
+        response_ms=result.response_ms,
+        content_ok=result.content_ok,
+        rule_result=rule_result,
+        error_detail=result.error_detail,
+    )
+    service.status = result.status
+    db.add(observation)
+    db.flush()
+    return observation
 
 
 @app.exception_handler(ConfigurationError)
@@ -291,3 +319,109 @@ def resolve_incident(incident_id: int, payload: IncidentResolutionIn, db: Sessio
     db.add(AuditEvent(event_type="incident_resolved", component="api", result="verified", detail=str(incident.id)))
     db.commit()
     return {"id": incident.id, "status": incident.status, "closed_at": incident.closed_at}
+
+
+@app.post("/api/v1/incidents/{incident_id}/remediate", dependencies=[Depends(require_write_key)], tags=["remediation"])
+def remediate_incident(incident_id: int, payload: RemediationIn, db: Session = Depends(get_db)) -> dict[str, object]:
+    """Ejecuta exclusivamente la restauración segura del sitio de laboratorio.
+
+    La API nunca ejecuta comandos de Docker, del anfitrión ni de infraestructura
+    externa. Cualquier acción fuera de la lista blanca se registra y escala.
+    """
+    incident = db.get(Incident, incident_id)
+    if incident is None:
+        raise HTTPException(status_code=404, detail="incident_not_found")
+    if incident.status != OPEN:
+        raise HTTPException(status_code=409, detail="incident_not_open")
+    service = db.get(Service, incident.service_id)
+    if service is None:  # protección de integridad ante una base dañada
+        raise HTTPException(status_code=409, detail="incident_service_not_found")
+
+    attempt = RemediationAttempt(
+        incident_id=incident.id,
+        action=payload.action,
+        status="started",
+        reason="requested",
+    )
+    db.add(attempt)
+    db.flush()
+
+    try:
+        execute_remediation(payload.action, settings.site_control_url, settings.lab_control_token)
+    except RemediationError as exc:
+        attempt.status = "escalated"
+        attempt.reason = str(exc)
+        attempt.finished_at = utc_now()
+        incident.status = ESCALATED
+        db.add(
+            AuditEvent(
+                event_type="incident_escalated",
+                component="remediation",
+                result="not_executed",
+                detail=f"incident={incident.id}; reason={attempt.reason}",
+            )
+        )
+        db.commit()
+        return {
+            "incident_id": incident.id,
+            "attempt_id": attempt.id,
+            "status": incident.status,
+            "executed": False,
+            "reason": attempt.reason,
+        }
+
+    observation = persist_revalidation(db, service)
+    attempt.finished_at = utc_now()
+    attempt.revalidation_observation_id = observation.id
+    incident.last_observation_id = observation.id
+    if observation.status == "healthy":
+        attempt.status = "executed"
+        attempt.reason = "revalidated_healthy"
+        incident.status = RESOLVED
+        incident.closed_at = utc_now()
+        result = "resolved"
+        event_type = "remediation_succeeded"
+    else:
+        attempt.status = "escalated"
+        attempt.reason = f"revalidation_{observation.status}"
+        incident.status = ESCALATED
+        result = "escalated"
+        event_type = "incident_escalated"
+    db.add(
+        AuditEvent(
+            event_type=event_type,
+            component="remediation",
+            result=result,
+            detail=f"incident={incident.id}; attempt={attempt.id}; observation={observation.id}",
+        )
+    )
+    db.commit()
+    return {
+        "incident_id": incident.id,
+        "attempt_id": attempt.id,
+        "status": incident.status,
+        "executed": attempt.status == "executed",
+        "revalidation_observation_id": observation.id,
+        "reason": attempt.reason,
+    }
+
+
+@app.get("/api/v1/incidents/{incident_id}/remediations", tags=["remediation"])
+def list_remediation_attempts(incident_id: int, db: Session = Depends(get_db)) -> list[dict[str, object]]:
+    if db.get(Incident, incident_id) is None:
+        raise HTTPException(status_code=404, detail="incident_not_found")
+    attempts = db.scalars(
+        select(RemediationAttempt).where(RemediationAttempt.incident_id == incident_id).order_by(RemediationAttempt.id)
+    )
+    return [
+        {
+            "id": item.id,
+            "action": item.action,
+            "status": item.status,
+            "reason": item.reason,
+            "started_at": item.started_at,
+            "finished_at": item.finished_at,
+            "revalidation_observation_id": item.revalidation_observation_id,
+        }
+        for item in attempts
+    ]
