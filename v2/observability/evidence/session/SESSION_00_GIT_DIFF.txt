@@ -1,0 +1,12 @@
+Captured: 2026-07-11T02:35:01-04:00
+
+git diff --stat
+docs/00-blueprints/BP-001 — Blueprint Project Charter_v0.5.docx | Bin 44433 -> 48834 bytes
+1 file changed, 0 insertions(+), 0 deletions(-)
+
+git diff --name-status
+M docs/00-blueprints/BP-001 — Blueprint Project Charter_v0.5.docx
+
+Unicode/name anomaly scan:
+- No #U2014-like filename marker was detected.
+- Console rendering of Unicode document names differs by code page; no mass renaming was performed.

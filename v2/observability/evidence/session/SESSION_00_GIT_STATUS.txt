@@ -1,0 +1,12 @@
+Captured: 2026-07-11T02:35:01-04:00
+Repository: prototipo
+Branch: feature/REQ-NF-002-implementacion-v2
+
+git status --short
+ M "docs/00-blueprints/BP-001 — Blueprint Project Charter_v0.5.docx"
+?? "docs/00-blueprints/BP-001 — Blueprint Project Charter_v0.5.pdf"
+
+Disposition:
+- Both BP-001 artifacts pre-existed this closeout session.
+- They are excluded from all V2 technical closeout commits.
+- They are preserved in backup pre-closeout-v2_20260711T023501.

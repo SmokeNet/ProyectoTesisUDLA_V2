@@ -1,0 +1,16 @@
+Captured: 2026-07-11T02:35:01-04:00
+
+4699b81 (HEAD -> feature/REQ-NF-002-implementacion-v2) feat(REQ-F-021): incorpora dashboard de observabilidad
+e52be07 feat(REQ-F-011): agrega remediacion segura y revalidacion
+d4a3246 feat(REQ-F-007): gestiona ciclo de incidentes V2
+12cb693 feat(REQ-F-004): agrega observación sintética y detección
+f1573fc chore(EVD-013): vincula evidencias del núcleo V2
+05983c2 feat(REQ-NF-002): implementa núcleo ejecutable V2
+781f95c docs(BL-002): consolida baseline documental V2
+fe49e00 (origin/main, origin/HEAD, main) Consolida línea base de requisitos y arquitectura V2
+94f2d05 (origen-anterior/main, origen-anterior/HEAD) Reestructura repositorio para reconstruccion oficial V2
+4d0fb0c (tag: BL-HIST-001) Estabiliza ecosistema final de observabilidad y auto-remediacion
+
+Remotes:
+origin https://github.com/SmokeNet/ProyectoTesisUDLA_V2.git (fetch/push)
+origen-anterior https://github.com/SmokeNet/ProyectoTesisUDLA.git (fetch/push)
